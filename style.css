@@ -1,0 +1,78 @@
+.NOS{
+    margin-top: 30px;
+    text-align: center;
+    padding-bottom: 155px;
+    color: rgb(66, 66, 66);
+    background-color: black;
+}
+
+.T{
+    color: #D92323;
+}
+
+.img-fluid{
+    width: 350px;
+    height: 800px;
+    margin-top: 30px;
+    background-color: black;
+}
+
+.col-md-6{
+    color: rgb(66,66,66);
+    background-color: black;
+}
+
+.quem-somos {
+    background-color: #000;
+    color: #fff;
+    width: 100%;
+    padding: 50px 0;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+     background-color: rgb(23, 23, 26);
+}
+
+main {
+    flex: 1;
+}
+
+footer{
+    background-color: rgb(23, 23, 26);
+    color: rgb(128, 128, 128);
+}
+
+.fundo{
+    margin: 0%;
+     background-color: rgba(23, 23, 26, 0.945);
+       color: rgb(128, 128, 128);
+}
+
+.rodape{
+    text-align: center;
+}
+
+.main{
+    margin: 0%;
+    background-color: rgba(23, 23, 26, 0.945);
+    color: rgb(128, 128, 128);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.col h3{
+    color: #D92323;
+}
+
+.card{
+    gap: 25px;
+}
